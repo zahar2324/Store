@@ -7,7 +7,7 @@ export const inngest = new Inngest({ id: "store-next" });
 
 export const asyncUserCreation = inngest.createFunction(
     {
-        id: 'sync-user-from-clerk'
+        id: 'store-user-created-from-clerk'
     },
     {
         event: 'clerk/user.created'
@@ -28,7 +28,7 @@ export const asyncUserCreation = inngest.createFunction(
 
 export const syncUserUpdation = inngest.createFunction(
     {
-        id: 'sync-user-from-clerk'
+        id: 'store-user-updated-from-clerk'
     },
     {
         event: 'clerk/user.updated'
@@ -50,7 +50,7 @@ export const syncUserUpdation = inngest.createFunction(
 
 export const asyncUserDeletion = inngest.createFunction(
     {
-        id: 'sync-user-from-clerk'
+        id: 'store-user-deleted-from-clerk'
     },
     {
         event: 'clerk/user.deleted'
